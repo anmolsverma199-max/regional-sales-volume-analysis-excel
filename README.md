@@ -47,7 +47,8 @@ The Excel dashboard includes:
 - Regional sales volume comparison.
 - Regional distribution charts for 2020 and 2021.
 - Visual comparison of regional performance.
-
+![Regional Sales Dashboard](/regional-sales-volume-analysis-excel/blob/main/Screenshot%202026-12-22%20235754.png)
+(/regional-sales-volume-analysis-excel/blob/main/Screenshot%202026-12-22%20235640.png)
 ## Key Business Findings
 
 1. Overall year-over-year volume growth slowed from 4.0% in Q1 to 2.7% in Q2 2021.
